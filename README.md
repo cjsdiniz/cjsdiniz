@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 I’m currently working on Web Development [HTML](https://en.wikipedia.org/wiki/HTML)+[CSS](https://en.wikipedia.org/wiki/CSS)+[Python](https://www.python.org/) 
+- 🔭 I’m currently working on Web Development [HTML](https://en.wikipedia.org/wiki/HTML)+[CSS](https://en.wikipedia.org/wiki/CSS)+[Python](https://www.python.org/)+[C#](https://dotnet.microsoft.com/en-us/languages/csharp)
 - 🌱 I’m currently learning [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)
 - 📫 How to reach me: cjsdiniz@outlook.com
 ---
